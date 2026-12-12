@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>K.A.Q Design Lab | 資料リデザイン事例</title>
+  <!-- 本文フォント：Noto Sans JP（Google Fonts から読み込み） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="page-top">
+
+  <!-- ===== ヘッダー ===== -->
+  <header class="site-header">
+    <a href="#top" class="brand"><img src="img/logo.png" alt="K.A.Q"><span>Design Lab</span></a>
+    <div class="header-links">
+      <a class="nav-note" href="https://note.com/k_a_q" target="_blank">note</a>
+      <!-- class="js-open-form" が付いたボタンを押すと、問い合わせフォームが開く -->
+      <button type="button" class="btn-contact js-open-form">お問い合わせ</button>
+    </div>
+  </header>
+
+  <!-- ===== 冒頭 ===== -->
+  <section class="hero" id="top">
+    <p class="hero-label">Emotional Design ／ 1,000 Knocks</p>
+    <!-- メイン見出し（大）と補足（小）の2段 -->
+    <div class="hero-copy">
+      <h1>感情が<br>伝わる資料に。</h1>
+      <p class="hero-sub">あなたの言葉が主役になるように、仕上げます。</p>
+    </div>
+    <div class="hero-text">
+      <p>原稿から「誰に、どんな気持ちになってほしいか」を読み取り、話し手が自分の言葉で語れる資料に仕上げます。主役はスライドではなく、話すあなたです。納品は、そのまま編集できるPowerPointです。</p>
+      <p class="note">※掲載事例は、すべて架空の依頼（自主制作「<a href="https://note.com/k_a_q/n/n52261798a86f" target="_blank">感情設計 1,000本ノック</a>」）をもとに制作したものです。企業名・団体名・数値は架空です。実際のお客様の資料は守秘義務のため掲載していません。</p>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       AI版との比較（目玉セクション）
+       同じ原稿を「AIに頼んだ場合」と「K.A.Qが仕上げた場合」で並べる
+       ※主張：資料が主役ではなく、話し手が主役
+       ====================================================== -->
+  <section class="vs-ai" id="vs-ai">
+    <p class="section-label">Same manuscript, two answers</p>
+    <h2 class="vs-title">資料が話すのか、<br>あなたが話すのか。</h2>
+    <p class="vs-lead">同じ原稿を、AIに頼んだ場合と、K.A.Qが仕上げた場合。</p>
+
+    <div class="vs-row">
+      <figure class="vs-item">
+        <a href="img/002_before.jpg" target="_blank"><img src="img/002_before.jpg" alt="原稿" loading="lazy"></a>
+        <figcaption><span class="vs-label">原稿</span>住宅販売会社の営業研修「初回来場のお客様に、次のアポを取る」</figcaption>
+      </figure>
+      <figure class="vs-item">
+        <a href="img/002_ai.jpg" target="_blank"><img src="img/002_ai.jpg" alt="AIに頼んだ場合" loading="lazy"></a>
+        <figcaption><span class="vs-label">AIに頼んだ場合</span>情報は正しく、きれいに整います。ただ、3つのステップが同じ重さで並び、資料が説明の主役になります。話し手は、それを読み上げる役に回りがちです。</figcaption>
+      </figure>
+      <figure class="vs-item vs-kaq">
+        <a href="img/002_after.jpg" target="_blank"><img src="img/002_after.jpg" alt="K.A.Qが仕上げた場合" loading="lazy"></a>
+        <figcaption><span class="vs-label">K.A.Qが仕上げた場合</span>ゴールの「次のアポ」へ向かう流れと、人の姿を入れました。話し手が場面を思い浮かべながら、自分の言葉で語れます。最後の心得も、話し手の口から出る一言にしています。</figcaption>
+      </figure>
+    </div>
+
+    <!-- AI版の作り方（公平さのための注記）。指示文はkenさんに確認して書き換える -->
+    <p class="vs-method">※AI版は、原稿をそのままMicrosoft Copilotに渡し、スライドの作成を依頼して出てきたものを手を加えずに掲載しています。（指示文：<!-- ここにCopilotへの指示文 -->確認中）</p>
+  </section>
+
+  <!-- ===== 事例の目次（グリッド） =====
+       カードをクリックすると、その事例へ移動します。
+       仕組み：<a href="#no001"> → id="no001" の場所へジャンプ -->
+  <section class="grid-index" id="index">
+    <p class="section-label">Works</p>
+    <div class="grid-group">
+      <h2 class="grid-cat"><a href="#kenshu">研修・教育資料</a></h2>
+      <div class="grid">
+        <a class="card" href="#no001">
+          <img src="img/001_after.jpg" alt="" loading="lazy">
+          <span class="card-num">001</span>
+          <span class="card-title">派遣と紹介、何が違うの？</span>
+        </a>
+        <a class="card" href="#no002">
+          <img src="img/002_after.jpg" alt="" loading="lazy">
+          <span class="card-num">002</span>
+          <span class="card-title">初回来場のお客様に、次のアポを取る</span>
+        </a>
+        <a class="card" href="#no003">
+          <img src="img/003_after.jpg" alt="" loading="lazy">
+          <span class="card-num">003</span>
+          <span class="card-title">ヒヤリハットとは何か</span>
+        </a>
+        <a class="card" href="#no004">
+          <img src="img/004_after.jpg" alt="" loading="lazy">
+          <span class="card-num">004</span>
+          <span class="card-title">認知症の方への声かけ 基本</span>
+        </a>
+        <a class="card" href="#no007">
+          <img src="img/007_after.jpg" alt="" loading="lazy">
+          <span class="card-num">007</span>
+          <span class="card-title">クレーム対応の基本フロー</span>
+        </a>
+      </div>
+    </div>
+    <div class="grid-group">
+      <h2 class="grid-cat"><a href="#company">会社説明・採用・説明会資料</a></h2>
+      <div class="grid">
+        <a class="card" href="#no008">
+          <img src="img/008_after.jpg" alt="" loading="lazy">
+          <span class="card-num">008</span>
+          <span class="card-title">あなたのキャリアに、正直に向き合います。</span>
+        </a>
+        <a class="card" href="#no010">
+          <img src="img/010_after.jpg" alt="" loading="lazy">
+          <span class="card-num">010</span>
+          <span class="card-title">会社概要</span>
+        </a>
+        <a class="card" href="#no011">
+          <img src="img/011_after.jpg" alt="" loading="lazy">
+          <span class="card-num">011</span>
+          <span class="card-title">本校が大切にしている3つの教育方針</span>
+        </a>
+      </div>
+    </div>
+    <div class="grid-group">
+      <h2 class="grid-cat"><a href="#meeting">会議・報告・営業資料</a></h2>
+      <div class="grid">
+        <a class="card" href="#no005">
+          <img src="img/005_after.jpg" alt="" loading="lazy">
+          <span class="card-num">005</span>
+          <span class="card-title">来店数・成約率 振り返り</span>
+        </a>
+        <a class="card" href="#no006">
+          <img src="img/006_after.jpg" alt="" loading="lazy">
+          <span class="card-num">006</span>
+          <span class="card-title">上腕式血圧計の特長</span>
+        </a>
+        <a class="card" href="#no009">
+          <img src="img/009_after.jpg" alt="" loading="lazy">
+          <span class="card-num">009</span>
+          <span class="card-title">目次</span>
+        </a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ======================================================
+       カテゴリ：研修・教育資料
+       ====================================================== -->
+  <section class="category" id="kenshu">
+    <h2><span class="en">Training</span>研修・教育資料</h2>
+
+  <!-- ===== No.001 ===== -->
+  <article class="case" id="no001">
+    <div class="case-meta">
+      <p class="num">No.<span>001</span></p>
+      <p class="tag">新人営業研修</p>
+      <h3>派遣と紹介、何が違うの？</h3>
+      <p class="client">人材派遣会社／新人営業向け</p>
+      <!-- この事例のnote記事 -->
+      <a class="note-link" href="https://note.com/k_a_q/n/n2808e6b065b9" target="_blank">noteで制作の考え方を読む</a>
+    </div>
+    <div class="case-body">
+      <figure class="before">
+        <a href="img/001_before.jpg" target="_blank"><img src="img/001_before.jpg" alt="No.001 原稿" loading="lazy"></a>
+        <figcaption>Before ／ 原稿</figcaption>
+      </figure>
+      <figure class="after">
+        <a href="img/001_after.jpg" target="_blank"><img src="img/001_after.jpg" alt="No.001 仕上がり" loading="lazy"></a>
+        <figcaption>After ／ 仕上がり</figcaption>
+      </figure>
+      <p class="point"><span>Point</span>二段組の箇条書きを、項目ごとに左右で見比べられる対比表に。最後の使い分けは「短期／長期」の選択として見せ、営業の場でそのまま話せる形にしました。</p>
+    </div>
+  </article>
+
+  <!-- ===== No.002 ===== -->
+  <article class="case" id="no002">
+    <div class="case-meta">
+      <p class="num">No.<span>002</span></p>
+      <p class="tag">営業研修</p>
+      <h3>初回来場のお客様に、次のアポを取る</h3>
+      <p class="client">住宅販売会社／営業スタッフ向け</p>
+      <!-- この事例のnote記事 -->
+      <a class="note-link" href="https://note.com/k_a_q/n/nd196f44b20a1" target="_blank">noteで制作の考え方を読む</a>
+    </div>
+    <div class="case-body">
+      <figure class="before">
+        <a href="img/002_before.jpg" target="_blank"><img src="img/002_before.jpg" alt="No.002 原稿" loading="lazy"></a>
+        <figcaption>Before ／ 原稿</figcaption>
+      </figure>
+      <figure class="after">
+        <a href="img/002_after.jpg" target="_blank"><img src="img/002_after.jpg" alt="No.002 仕上がり" loading="lazy"></a>
+        <figcaption>After ／ 仕上がり</figcaption>
+      </figure>
+      <p class="point"><span>Point</span>3つのステップを右肩上がりの矢印に乗せ、ゴールが「次のアポ」だと一目で分かる構成に。最後の心得は人物の吹き出しにして、押しつけない言い方に。</p>
+    </div>
+  </article>
+
+  <!-- ===== No.003 ===== -->
+  <article class="case" id="no003">
+    <div class="case-meta">
+      <p class="num">No.<span>003</span></p>
+      <p class="tag">安全研修</p>
+      <h3>ヒヤリハットとは何か</h3>
+      <p class="client">製造業／現場スタッフ向け</p>
+      <!-- この事例のnote記事 -->
+      <a class="note-link" href="https://note.com/k_a_q/n/n2c17844451dd" target="_blank">noteで制作の考え方を読む</a>
+    </div>
+    <div class="case-body">
+      <figure class="before">
+        <a href="img/003_before.jpg" target="_blank"><img src="img/003_before.jpg" alt="No.003 原稿" loading="lazy"></a>
+        <figcaption>Before ／ 原稿</figcaption>
+      </figure>
+      <figure class="after">
+        <a href="img/003_after.jpg" target="_blank"><img src="img/003_after.jpg" alt="No.003 仕上がり" loading="lazy"></a>
+        <figcaption>After ／ 仕上がり</figcaption>
+      </figure>
+      <p class="point"><span>Point</span>「なぜ大事？」「大げさな！」「どうやるの？」と受講者の本音に沿った見出しに。報告の言い方の例まで示し、「口頭でOK」と行動のハードルを下げました。</p>
+    </div>
+  </article>
+
+  <!-- ===== No.004 ===== -->
+  <article class="case" id="no004">
+    <div class="case-meta">
+      <p class="num">No.<span>004</span></p>
+      <p class="tag">介護研修</p>
+      <h3>認知症の方への声かけ 基本</h3>
+      <p class="client">社会福祉法人／介護スタッフ向け</p>
+      <!-- この事例のnote記事 -->
+      <a class="note-link" href="https://note.com/k_a_q/n/n640c6f2f4db3" target="_blank">noteで制作の考え方を読む</a>
+    </div>
+    <div class="case-body">
+      <figure class="before">
+        <a href="img/004_before.jpg" target="_blank"><img src="img/004_before.jpg" alt="No.004 原稿" loading="lazy"></a>
+        <figcaption>Before ／ 原稿</figcaption>
+      </figure>
+      <figure class="after">
+        <a href="img/004_after.jpg" target="_blank"><img src="img/004_after.jpg" alt="No.004 仕上がり" loading="lazy"></a>
+        <figcaption>After ／ 仕上がり</figcaption>
+      </figure>
+      <p class="point"><span>Point</span>×と○の言い換え例を添えて、明日の現場ですぐ使える形に。温かい色とイラストで、「正しさより安心感」というメッセージをページ全体で伝えます。</p>
+    </div>
+  </article>
+
+  <!-- ===== No.007 ===== -->
+  <article class="case" id="no007">
+    <div class="case-meta">
+      <p class="num">No.<span>007</span></p>
+      <p class="tag">接客研修</p>
+      <h3>クレーム対応の基本フロー</h3>
+      <p class="client">外食チェーン／店舗スタッフ向け</p>
+      <!-- この事例のnote記事 -->
+      <a class="note-link" href="https://note.com/k_a_q/n/n0ce105821476" target="_blank">noteで制作の考え方を読む</a>
+    </div>
+    <div class="case-body">
+      <figure class="before">
+        <a href="img/007_before.jpg" target="_blank"><img src="img/007_before.jpg" alt="No.007 原稿" loading="lazy"></a>
+        <figcaption>Before ／ 原稿</figcaption>
+      </figure>
+      <figure class="after">
+        <a href="img/007_after.jpg" target="_blank"><img src="img/007_after.jpg" alt="No.007 仕上がり" loading="lazy"></a>
+        <figcaption>After ／ 仕上がり</figcaption>
+      </figure>
+      <p class="point"><span>Point</span>4ステップの前に「環境準備」を置いた横並びのフローに。各ステップに「言ってはいけない一言」を添え、現場の場面が浮かぶようにしました。</p>
+    </div>
+  </article>
+
+    <!-- ほかのカテゴリへ移動するグリッド -->
+    <nav class="jump">
+      <p class="jump-label">ほかの資料を見る</p>
+      <div class="jump-grid">
+      <a href="#company" class="jump-card"><span class="en">Company / Recruiting</span>会社説明・採用・説明会資料</a>
+      <a href="#meeting" class="jump-card"><span class="en">Meeting / Sales</span>会議・報告・営業資料</a>
+        <a href="#index" class="jump-card"><span class="en">Index</span>事例一覧へ戻る</a>
+      </div>
+      <!-- data-type の文字が、Googleフォームの「資料の種類」に最初から選ばれる（フォームの選択肢と同じ文字にすること） -->
+      <button type="button" class="btn-consult js-open-form" data-type="研修・教育">この種類の資料を相談する</button>
+    </nav>
+  </section>
+
+  <!-- ======================================================
+       カテゴリ：会社説明・採用・説明会資料
+       ====================================================== -->
+  <section class="category" id="company">
+    <h2><span class="en">Company / Recruiting</span>会社説明・採用・説明会資料</h2>
+
+  <!-- ===== No.008 ===== -->
+  <article class="case" id="no008">
+    <div class="case-meta">
+      <p class="num">No.<span>008</span></p>
+      <p class="tag">会社説明資料</p>
+      <h3>あなたのキャリアに、正直に向き合います。</h3>
+      <p class="client">人材紹介会社／表紙</p>
+      <!-- この事例のnote記事 -->
+      <a class="note-link" href="https://note.com/k_a_q/n/n7f515d67e07e" target="_blank">noteで制作の考え方を読む</a>
+    </div>
+    <div class="case-body">
+      <figure class="before">
+        <a href="img/008_before.jpg" target="_blank"><img src="img/008_before.jpg" alt="No.008 原稿" loading="lazy"></a>
+        <figcaption>Before ／ 原稿</figcaption>
+      </figure>
+      <figure class="after">
+        <a href="img/008_after.jpg" target="_blank"><img src="img/008_after.jpg" alt="No.008 仕上がり" loading="lazy"></a>
+        <figcaption>After ／ 仕上がり</figcaption>
+      </figure>
+      <p class="point"><span>Point</span>文字だけの表紙を、写真と明朝体で「誠実さ」が伝わる表紙に。実績の数字はあえて小さく添え、押しつけない信頼感を狙いました。</p>
+    </div>
+  </article>
+
+  <!-- ===== No.010 ===== -->
+  <article class="case" id="no010">
+    <div class="case-meta">
+      <p class="num">No.<span>010</span></p>
+      <p class="tag">会社概要</p>
+      <h3>会社概要</h3>
+      <p class="client">物流会社／会社紹介</p>
+      <!-- この事例のnote記事 -->
+      <a class="note-link" href="https://note.com/k_a_q/n/n558b3461f3db" target="_blank">noteで制作の考え方を読む</a>
+    </div>
+    <div class="case-body">
+      <figure class="before">
+        <a href="img/010_before.jpg" target="_blank"><img src="img/010_before.jpg" alt="No.010 原稿" loading="lazy"></a>
+        <figcaption>Before ／ 原稿</figcaption>
+      </figure>
+      <figure class="after">
+        <a href="img/010_after.jpg" target="_blank"><img src="img/010_after.jpg" alt="No.010 仕上がり" loading="lazy"></a>
+        <figcaption>After ／ 仕上がり</figcaption>
+      </figure>
+      <p class="point"><span>Point</span>いちばん伝えたい一文を最上部へ。強み3つは斜めの帯でリズムよく見せ、基本情報は下段に静かに整理しました。</p>
+    </div>
+  </article>
+
+  <!-- ===== No.011 ===== -->
+  <article class="case" id="no011">
+    <div class="case-meta">
+      <p class="num">No.<span>011</span></p>
+      <p class="tag">保護者説明会</p>
+      <h3>本校が大切にしている3つの教育方針</h3>
+      <p class="client">私立中高一貫校／保護者向け・投影用</p>
+      <!-- この事例のnote記事 -->
+      <a class="note-link" href="https://note.com/k_a_q/n/n2c54e406a356" target="_blank">noteで制作の考え方を読む</a>
+    </div>
+    <div class="case-body">
+      <figure class="before">
+        <a href="img/011_before.jpg" target="_blank"><img src="img/011_before.jpg" alt="No.011 原稿" loading="lazy"></a>
+        <figcaption>Before ／ 原稿</figcaption>
+      </figure>
+      <figure class="after">
+        <a href="img/011_after.jpg" target="_blank"><img src="img/011_after.jpg" alt="No.011 仕上がり" loading="lazy"></a>
+        <figcaption>After ／ 仕上がり</figcaption>
+      </figure>
+      <p class="point"><span>Point</span>生徒の写真で学校の空気をそのまま伝え、方針は大きな数字で区切りました。「うちの子に合っているかも」と感じてもらうことがゴールです。</p>
+    </div>
+  </article>
+
+    <!-- ほかのカテゴリへ移動するグリッド -->
+    <nav class="jump">
+      <p class="jump-label">ほかの資料を見る</p>
+      <div class="jump-grid">
+      <a href="#kenshu" class="jump-card"><span class="en">Training</span>研修・教育資料</a>
+      <a href="#meeting" class="jump-card"><span class="en">Meeting / Sales</span>会議・報告・営業資料</a>
+        <a href="#index" class="jump-card"><span class="en">Index</span>事例一覧へ戻る</a>
+      </div>
+      <!-- data-type の文字が、Googleフォームの「資料の種類」に最初から選ばれる（フォームの選択肢と同じ文字にすること） -->
+      <button type="button" class="btn-consult js-open-form" data-type="会社説明・採用・説明会">この種類の資料を相談する</button>
+    </nav>
+  </section>
+
+  <!-- ======================================================
+       カテゴリ：会議・報告・営業資料
+       ====================================================== -->
+  <section class="category" id="meeting">
+    <h2><span class="en">Meeting / Sales</span>会議・報告・営業資料</h2>
+
+  <!-- ===== No.005 ===== -->
+  <article class="case" id="no005">
+    <div class="case-meta">
+      <p class="num">No.<span>005</span></p>
+      <p class="tag">月次会議</p>
+      <h3>来店数・成約率 振り返り</h3>
+      <p class="client">自動車販売会社／店長会議用</p>
+      <!-- この事例のnote記事 -->
+      <a class="note-link" href="https://note.com/k_a_q/n/n261006106b11" target="_blank">noteで制作の考え方を読む</a>
+    </div>
+    <div class="case-body">
+      <figure class="before">
+        <a href="img/005_before.jpg" target="_blank"><img src="img/005_before.jpg" alt="No.005 原稿" loading="lazy"></a>
+        <figcaption>Before ／ 原稿</figcaption>
+      </figure>
+      <figure class="after">
+        <a href="img/005_after.jpg" target="_blank"><img src="img/005_after.jpg" alt="No.005 仕上がり" loading="lazy"></a>
+        <figcaption>After ／ 仕上がり</figcaption>
+      </figure>
+      <p class="point"><span>Point</span>数字の表を、店舗ごとの前月比較グラフに。増減は色とバッジで示し、会議で「どこを見ればいいか」が数秒で分かるようにしました。</p>
+    </div>
+  </article>
+
+  <!-- ===== No.006 ===== -->
+  <article class="case" id="no006">
+    <div class="case-meta">
+      <p class="num">No.<span>006</span></p>
+      <p class="tag">製品紹介</p>
+      <h3>上腕式血圧計の特長</h3>
+      <p class="client">医療機器メーカー／病院向け営業資料</p>
+      <!-- この事例のnote記事 -->
+      <a class="note-link" href="https://note.com/k_a_q/n/n2208be2cef73" target="_blank">noteで制作の考え方を読む</a>
+    </div>
+    <div class="case-body">
+      <figure class="before">
+        <a href="img/006_before.jpg" target="_blank"><img src="img/006_before.jpg" alt="No.006 原稿" loading="lazy"></a>
+        <figcaption>Before ／ 原稿</figcaption>
+      </figure>
+      <figure class="after">
+        <a href="img/006_after.jpg" target="_blank"><img src="img/006_after.jpg" alt="No.006 仕上がり" loading="lazy"></a>
+        <figcaption>After ／ 仕上がり</figcaption>
+      </figure>
+      <p class="point"><span>Point</span>仕様の羅列から、現場が得するメリット3つを先頭に。仕様は下段に小さく残し、「ぱっと見る人」と「細かく確認する人」の両方に応えます。</p>
+    </div>
+  </article>
+
+  <!-- ===== No.009 ===== -->
+  <article class="case" id="no009">
+    <div class="case-meta">
+      <p class="num">No.<span>009</span></p>
+      <p class="tag">提案書</p>
+      <h3>目次</h3>
+      <p class="client">不動産管理会社／オーナー向け提案</p>
+      <!-- この事例のnote記事 -->
+      <a class="note-link" href="https://note.com/k_a_q/n/n852c8f14c9cf" target="_blank">noteで制作の考え方を読む</a>
+    </div>
+    <div class="case-body">
+      <figure class="before">
+        <a href="img/009_before.jpg" target="_blank"><img src="img/009_before.jpg" alt="No.009 原稿" loading="lazy"></a>
+        <figcaption>Before ／ 原稿</figcaption>
+      </figure>
+      <figure class="after">
+        <a href="img/009_after.jpg" target="_blank"><img src="img/009_after.jpg" alt="No.009 仕上がり" loading="lazy"></a>
+        <figcaption>After ／ 仕上がり</figcaption>
+      </figure>
+      <p class="point"><span>Point</span>写真を薄く敷いた帯で章を区切り、目次そのものを「これから始まる話」の予告編に仕立てました。</p>
+    </div>
+  </article>
+
+    <!-- ほかのカテゴリへ移動するグリッド -->
+    <nav class="jump">
+      <p class="jump-label">ほかの資料を見る</p>
+      <div class="jump-grid">
+      <a href="#kenshu" class="jump-card"><span class="en">Training</span>研修・教育資料</a>
+      <a href="#company" class="jump-card"><span class="en">Company / Recruiting</span>会社説明・採用・説明会資料</a>
+        <a href="#index" class="jump-card"><span class="en">Index</span>事例一覧へ戻る</a>
+      </div>
+      <!-- data-type の文字が、Googleフォームの「資料の種類」に最初から選ばれる（フォームの選択肢と同じ文字にすること） -->
+      <button type="button" class="btn-consult js-open-form" data-type="会議・報告・営業">この種類の資料を相談する</button>
+    </nav>
+  </section>
+
+  <!-- ===== 最後 ===== -->
+  <section class="closing">
+    <p class="closing-lead">研修資料、会社説明資料、会議資料、イベント登壇資料。<br>原稿の段階からご相談いただけます。</p>
+    <p class="contact">オンラインの打ち合わせなしで、メールだけで進められます。<br>原稿をお送りいただければ、お見積りをお返しします。</p>
+    <p><button type="button" class="btn-contact btn-large js-open-form">お問い合わせフォームを開く</button></p>
+    <p><a href="https://note.com/k_a_q" target="_blank" class="note-link light">制作の考え方はnoteで発信しています</a></p>
+  </section>
+
+  <footer class="site-footer"><a href="#index">事例一覧へ</a>　© K.A.Q Design Lab</footer>
+
+
+  <!-- ======================================================
+       問い合わせフォーム（ポップアップ）
+       ・<dialog> は「開く／閉じる」ができる箱。開閉は script.js
+       ・中身は Googleフォームを埋め込み（iframe）。
+         送信内容は kenさんのGoogleアカウントに届く。ページ上にメールアドレスは出ない。
+       ・URLの最後の ?embedded=true が「埋め込み用」の印
+       ====================================================== -->
+  <dialog class="contact-dialog" id="contact-dialog">
+    <div class="form-head">
+      <h2>お問い合わせ</h2>
+      <button type="button" class="form-close js-close-form" aria-label="閉じる">×</button>
+    </div>
+    <p class="form-lead">メールだけでやり取りします。分かる範囲でご記入ください。</p>
+    <div class="form-frame">
+      <iframe id="form-iframe" src="https://docs.google.com/forms/d/e/1FAIpQLSfrGVhgTWUlz3AECF1Rmqvd2RkOEFIU0WC0Xw0QPaT6alMK9g/viewform?embedded=true" title="お問い合わせフォーム" loading="lazy">読み込んでいます…</iframe>
+    </div>
+    <!-- 埋め込みが表示されない環境向けの予備リンク（新しいタブでフォームを開く） -->
+    <p class="form-note">フォームが表示されない場合は<a href="https://docs.google.com/forms/d/e/1FAIpQLSfrGVhgTWUlz3AECF1Rmqvd2RkOEFIU0WC0Xw0QPaT6alMK9g/viewform" target="_blank">こちら（新しいタブで開きます）</a></p>
+  </dialog>
+
+  <!-- 最上部へ戻るボタン（画面右下に固定。スクロールすると現れる） -->
+  <a href="#page-top" class="to-top" aria-label="ページの最上部へ戻る">↑<span>TOP</span></a>
+
+  <!-- 画像のマウスオン拡大、TOPボタン、問い合わせフォームの開閉は script.js -->
+  <script src="script.js"></script>
+</body>
+</html>
